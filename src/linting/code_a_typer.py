@@ -1,7 +1,7 @@
 """Code simple à typer."""
 
 
-def additionne(a, b):
+def additionne(a: int, b: int) -> int:
     """Calcule la somme de deux nombres.
 
     Args:
@@ -14,7 +14,7 @@ def additionne(a, b):
     return a + b
 
 
-def totalise(nombres):
+def totalise(nombres: list[int]) -> int:
     """Calcule la somme d'un itérable de nombres.
 
     Args:
@@ -29,7 +29,7 @@ def totalise(nombres):
     return total
 
 
-def met_en_majuscules(dictionnaire):
+def met_en_majuscules(dictionnaire: dict) -> dict:
     """Crée un dictionnaire aux clés en majuscules à partir d'un dictionnaire donné.
 
     Args:
